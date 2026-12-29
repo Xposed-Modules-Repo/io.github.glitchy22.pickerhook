@@ -1,0 +1,1 @@
+An LSPosed module that redirects Android file-picker intents (especially DocumentsUI flows) to a user-selected file manager.
